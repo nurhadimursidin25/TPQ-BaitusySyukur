@@ -1,0 +1,6 @@
+{
+  "name": "TPQ BaitusySyukur SPP Management System",
+  "description": "Real-time Tuition (SPP) and Student Management System for TPQ BaitusySyukur built with React and Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

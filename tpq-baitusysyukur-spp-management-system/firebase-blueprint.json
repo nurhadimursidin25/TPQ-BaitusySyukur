@@ -1,0 +1,46 @@
+{
+  "entities": {
+    "santri": {
+      "title": "Santri",
+      "description": "Data santri TPQ BaitusySyukur",
+      "properties": {
+        "namaLengkap": { "type": "string", "description": "Nama lengkap santri" },
+        "namaPanggilan": { "type": "string", "description": "Nama panggilan santri" },
+        "jenisKelamin": { "type": "string", "description": "Laki-laki (Ikhwan) atau Perempuan (Akhwat)" },
+        "namaWali": { "type": "string", "description": "Nama wali santri" },
+        "noHp": { "type": "string", "description": "No WhatsApp/HP wali" },
+        "alamat": { "type": "string", "description": "Alamat domisili" },
+        "createdAt": { "type": "string", "description": "Tanggal didaftarkan" }
+      },
+      "required": ["namaLengkap", "namaPanggilan", "jenisKelamin", "namaWali", "noHp"]
+    },
+    "spp_payments": {
+      "title": "Pembayaran SPP",
+      "description": "Catatan pembayaran SPP bulanan santri",
+      "properties": {
+        "santriId": { "type": "string", "description": "ID santri" },
+        "santriNama": { "type": "string", "description": "Nama santri" },
+        "bulan": { "type": "string", "description": "Nama bulan SPP (misal: Juli)" },
+        "tahun": { "type": "number", "description": "Tahun SPP (misal: 2026)" },
+        "nominal": { "type": "number", "description": "Nominal pembayaran" },
+        "tanggalBayar": { "type": "string", "description": "Tanggal transaksi dilakukan" },
+        "refNo": { "type": "string", "description": "Nomor referensi struk TRX-XXXXX" },
+        "catatan": { "type": "string", "description": "Catatan tambahan" },
+        "createdAt": { "type": "string", "description": "Timestamp pencatatan" }
+      },
+      "required": ["santriId", "bulan", "tahun", "nominal", "tanggalBayar"]
+    },
+    "cashflow_expenses": {
+      "title": "Pengeluaran Kas",
+      "description": "Catatan pengeluaran operasional TPQ",
+      "properties": {
+        "tanggal": { "type": "string", "description": "Tanggal pengeluaran" },
+        "keterangan": { "type": "string", "description": "Rincian keperluan pengeluaran" },
+        "nominal": { "type": "number", "description": "Nominal pengeluaran" },
+        "kategori": { "type": "string", "description": "Kategori pengeluaran" },
+        "createdAt": { "type": "string", "description": "Timestamp pencatatan" }
+      },
+      "required": ["tanggal", "keterangan", "nominal"]
+    }
+  }
+}
